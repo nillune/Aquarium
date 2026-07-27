@@ -15,7 +15,7 @@ namespace Aquarium.AquariumCode.Relics;
 [Pool(typeof(AquariumRelicPool))]
 public class BejeweledHook() : AquariumRelic
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new DynamicVar("Vigorous", 5M)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new DynamicVar("Vigorous", 7M)];
     protected override IEnumerable<IHoverTip> ExtraHoverTips
     {
         get

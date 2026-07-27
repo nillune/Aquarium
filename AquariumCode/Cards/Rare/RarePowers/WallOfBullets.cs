@@ -18,7 +18,7 @@ public class WallOfBullets() : AquariumCard(2,
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DynamicVar("BlockOnExhaust", 4M)];
     protected override IEnumerable<IHoverTip> ExtraHoverTips
     {
-        get => new[] {   HoverTipFactory.Static(StaticHoverTip.Block)};
+        get => new[] {   HoverTipFactory.Static(StaticHoverTip.Block), HoverTipFactory.FromKeyword(CardCmdPatches.Weapon)};
     }
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,

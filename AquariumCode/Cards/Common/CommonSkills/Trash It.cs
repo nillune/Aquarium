@@ -37,9 +37,10 @@ public class Trash_It() : AquariumCard(1,
             this);
         CardSelectorPrefs prefs = new CardSelectorPrefs(CardSelectorPrefs.ExhaustSelectionPrompt, 1);
         CardModel card = (await CardSelectCmd.FromHand(choiceContext, source.Owner, prefs, (Func<CardModel, bool>) null, (AbstractModel) source)).FirstOrDefault<CardModel>();
-        if (card == null)
-            return;
-        await CardCmd.Exhaust(choiceContext, card);
+        if (card != null)
+        {
+            CardPileAddResult? nullable = await CardCmd.Exhaust(choiceContext, card);
+        }
         //CardCmd.PreviewCardPileAdd(await CardPileCmd.AddGeneratedCardToCombat((CardModel) trashIt.CombatState.CreateCard<Dazed>(trashIt.Owner), PileType.Draw, true));
     }
 

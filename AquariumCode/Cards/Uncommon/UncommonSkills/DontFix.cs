@@ -29,6 +29,6 @@ public class DontFix() : AquariumCard(0,
     protected override void OnUpgrade()
     {
         //this.EnergyCost.UpgradeBy(-1);
-        this.DynamicVars["Power"].UpgradeValueBy(1M);
+        this.DynamicVars.Cards.UpgradeValueBy(1);
     }
 }

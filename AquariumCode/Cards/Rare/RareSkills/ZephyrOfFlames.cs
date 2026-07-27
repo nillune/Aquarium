@@ -11,7 +11,7 @@ using MegaCrit.Sts2.Core.Models.Powers;
 namespace Aquarium.AquariumCode.Cards.Rare;
 
 
-public class ZephyrOfFlames() : AquariumCard(2,
+public class ZephyrOfFlames() : AquariumCard(1,
     CardType.Skill, CardRarity.Rare,
     TargetType.Self)
 {

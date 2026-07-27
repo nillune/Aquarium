@@ -19,7 +19,7 @@ public class AssaultBattery() : AquariumCard(2,
     CardType.Attack, CardRarity.Common,
     TargetType.AllEnemies)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [ new DamageVar(10, ValueProp.Move),  (DynamicVar) new PowerVar<VulnerablePower>(2M) ];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [ new DamageVar(11, ValueProp.Move),  (DynamicVar) new PowerVar<VulnerablePower>(2M) ];
     protected override IEnumerable<IHoverTip> ExtraHoverTips
     {
         get => new[] {   HoverTipFactory.FromPower<VulnerablePower>()};

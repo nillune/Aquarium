@@ -11,6 +11,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace Aquarium.AquariumCode.Cards.Uncommon;
 
   //rip old feel pain
+//test
 public class FeelPain() : AquariumCard(1,
     CardType.Skill, CardRarity.Uncommon,
     TargetType.Self)

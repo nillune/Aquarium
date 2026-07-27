@@ -1,0 +1,19 @@
+﻿{
+  "AQUARIUM.MYSTERY_MAN.pages.description": "What is this? Something feels wrong here...\n[sine]...ereh gnorw sleef gnihtemoS ?siht si tahW[/sine]",
+  "AQUARIUM.MYSTERY_MAN.pages.INITIAL.options.YES.description": "Duplicate your [gold]Deck[/gold]. Receive [purple]Bad Luck[/purple].",
+  "AQUARIUM.MYSTERY_MAN.pages.INITIAL.options.YES.title": "Shatter",
+  "AQUARIUM.MYSTERY_MAN.pages.INITIAL.options.NO.description": "[red]Downgrade[/red] [blue]2[/blue] random cards. [green]Upgrade[/green] [blue]4[/blue] random cards.",
+  "AQUARIUM.MYSTERY_MAN.pages.INITIAL.options.NO": "Touch a Mirror",
+  "AQUARIUM.MYSTERY_MAN.pages.YES.description": "You concentrate and identify a giant seamless mirror in front of you.\nWith a swift kick you [jitter]SHATTER[/jitter] the giant mirror!\nRight as you shatter the mirror your reflection braces {pronounObject}self as {pronounSubject} becomes a thousand beautiful glittering shards.\n\nHow can a place like this exist?",
+  "AQUARIUM.MYSTERY_MAN.pages.NO.description": "You reach forth and meld into the reflection in front of you.\n[sine]Which one am I?[/sine]",
+  "AQUARIUM.MYSTERY_MAN.title": "Mystery Man",
+ 
+  "AQUARIUM.FISHING_SPOT.pages.description": "You stumble to a dead end pier while running from a horde of dangerous enemies. The waters are calm.\n\nSmall frys are swishing around in the ocean below. At the edge of the dock sits a [blue]fishing rod[/blue] and a [green]small can of bait[/green]. While there's no time to sit and fish, you could nab the hook from rod, or pick up the bait.\n\nEither way, you'll keep running right after...",
+  "AQUARIUM.FISHING_SPOT.pages.INITIAL.options.HOOK.description": "Enchant a card with [purple]Barbed[/purple]",
+  "AQUARIUM.FISHING_SPOT.pages.INITIAL.options.HOOK.title": "Grab the Hook",
+  "AQUARIUM.FISHING_SPOT.pages.INITIAL.options.BAIT.description": "Enchant a card with [purple]Barbed[/purple]",
+  "AQUARIUM.FISHING_SPOT.pages.INITIAL.options.BAIT": "Grab the Bait",
+  "AQUARIUM.FISHING_SPOT.pages.BAIT.description": "You snag the bait and make a run for it.",
+  "AQUARIUM.FISHING_SPOT.pages.HOOK.description": "You snag the hook and make a run for it.",
+  "AQUARIUM.FISHING_SPOT.title": "Fishing Spot"
+}

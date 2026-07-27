@@ -178,7 +178,7 @@
   "AQUARIUM-PESCOMANCER.description": "An enemy loses {Damage:diff()} HP {Repeat:diff()} times. Increase HP loss by 1 for this combat.",
   "AQUARIUM-PESCOMANCER.title": "Pescomancer",
 
-  "AQUARIUM-DONT_FIX.description": "Draw 2 Cards.\nGain {Power:diff()} [gold]Frail[/gold] at the start of your turn.",
+  "AQUARIUM-DONT_FIX.description": "Draw {Cards:diff()} Cards.\nGain {Power:diff()} [gold]Frail[/gold] at the start of your turn.",
   "AQUARIUM-DONT_FIX.title": "Don't Fix It",
 
   "AQUARIUM-ATTENTION_TO_DETAIL.description": "At the start of your turn, gain {Energy:energyIcons()}, and draw 1 less card.",
@@ -271,7 +271,7 @@
   "AQUARIUM-BRING_DOWN.description": "Deal {Damage:diff()} damage X times.\nDouble X if you have [gold]Frail[/gold].",
   "AQUARIUM-BRING_DOWN.title": "Bring Down",
 
-  "AQUARIUM-IMMOVABLE_OBJECT.description": "If you end your turn with [gold]Frail[/gold], double your [gold]Block[/gold].{IfUpgraded:show:\nGain {Block:diff()}} [gold]Block[/gold].",
+  "AQUARIUM-IMMOVABLE_OBJECT.description": "If you end your turn with [gold]Frail[/gold], double your [gold]Block[/gold].{IfUpgraded:show:\nGain {Block:diff()} [gold]Block[/gold]}.",
   "AQUARIUM-IMMOVABLE_OBJECT.title": "Immovable Object",
 
   "AQUARIUM-BLOOD_FYSHRISITE.description": "Deal {Damage:diff()} damage.\nAdd a copy of this to your draw pile,\nit costs {Energy:energyIcons()} less.",
@@ -291,7 +291,7 @@
   "AQUARIUM-BRUISE.description": "Deal {Damage:diff()} Damage.\nApply {FrailPower:diff()} [gold]Frail[/gold].",
   "AQUARIUM-BRUISE.title": "Bruise",
 
-  "AQUARIUM-TREAD_WATER.description": "Draw cards until you have {Cards:diff()} in your hand.",
+  "AQUARIUM-TREAD_WATER.description": "Draw {Cards:diff()} cards.\nThey [gold]Retain[/gold] this turn.",
   "AQUARIUM-TREAD_WATER.title": "Tread Water",
 
   "AQUARIUM-MAKESHIFT_AMMO.description": "Whenever you [gold]Exhaust[/gold] a card, Gain {Power:diff()} [gold]Vigor[/gold].",
@@ -314,5 +314,8 @@
   "AQUARIUM-EXTRA_STORAGE.title": "Extra Storage",
 
   "AQUARIUM-ME_IN_JAPAN.description": "Whenever you gain [gold]Frail[/gold], give other players gain {Power:diff()} [gold]Block[/gold].",
-  "AQUARIUM-ME_IN_JAPAN.title": "Me In Japan"
+  "AQUARIUM-ME_IN_JAPAN.title": "Me In Japan",
+
+  "AQUARIUM-PARADOX.description": "At the end of your turn, if this is in your [gold]Hand[/gold], add a copy of this to your [gold]Draw Pile[/gold].",
+  "AQUARIUM-PARADOX.title": "Paradox"
 }

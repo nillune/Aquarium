@@ -5,6 +5,9 @@ using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.ValueProps;
+using BaseLib.Utils;
+using MegaCrit.Sts2.Core.Commands.Builders;
+using MegaCrit.Sts2.Core.Models;
 
 namespace Aquarium.AquariumCode.Cards.Basic;
 
@@ -17,12 +20,12 @@ public class Blaster : AquariumCard
        
 
     }
-        
+   // public override int MaxUpgradeLevel => 12;
     protected override IEnumerable<DynamicVar> CanonicalVars => [ new DamageVar(3, ValueProp.Move), new RepeatVar(3)];
     
     protected override async Task OnPlay(MegaCrit.Sts2.Core.GameActions.Multiplayer.PlayerChoiceContext choiceContext, CardPlay play)
     {  
-        await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
+        AttackCommand attackCommand =  await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
             .FromCard(this, play)
             .Targeting(play.Target)
             .WithHitCount(DynamicVars.Repeat.IntValue)

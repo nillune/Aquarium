@@ -57,19 +57,19 @@ public sealed class PillarOfJunkPower : CustomPowerModel
         
         this.Flash();
         
-        // Gain block
+     
         await CreatureCmd.GainBlock(this.Owner, (Decimal)this.Amount, ValueProp.Unpowered, (CardPlay)null);
         
-        // Add random status card to hand
+      
         var statusCards = ModelDb.CardPool<StatusCardPool>()
             .GetUnlockedCards(this.Owner.Player.UnlockState, this.Owner.Player.RunState.CardMultiplayerConstraint);
         
-        var statusCardsForCombat = CardFactory.GetDistinctForCombat(
+        var newStatusCards = CardFactory.GetDistinctForCombat(
             this.Owner.Player,
             statusCards,
             1,
             this.Owner.Player.RunState.Rng.CombatCardGeneration);
         
-        await CardPileCmd.AddGeneratedCardsToCombat(statusCardsForCombat, PileType.Hand, this.Owner.Player);
+        await CardPileCmd.AddGeneratedCardsToCombat(newStatusCards, PileType.Hand, this.Owner.Player);
     }
 }

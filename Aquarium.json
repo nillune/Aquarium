@@ -6,6 +6,6 @@
   "version": "v1.0.14",
   "has_pck": true,
   "has_dll": true,
-  "dependencies": [{"id": "BaseLib", "min_version": "0.107.1"}],
+  "dependencies": [{"id": "BaseLib"}],
   "affects_gameplay": true
 }

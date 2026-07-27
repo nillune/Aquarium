@@ -35,5 +35,11 @@
 
   "AQUARIUM-LASER_POINTER.description": "The first time you play a power each combat, [gold]Exhaust[/gold] [blue]1[/blue] card from your [gold]Draw Pile[/gold].",
   "AQUARIUM-LASER_POINTER.flavor": "[red]Details for this relic will be revealed in the future...[/red]",
-  "AQUARIUM-LASER_POINTER.title": "Laser Pointer"
+  "AQUARIUM-LASER_POINTER.title": "Laser Pointer",
+
+  "AQUARIUM-FUTURE_GIFT.description": "After entering [blue]4[/blue] [gold]?[/gold] rooms, gain [blue]{Gold}[/blue] [gold]Gold[/gold]",
+  "AQUARIUM-FUTURE_GIFT.flavor": "[red]Details for this relic will be revealed in the future...[/red]",
+  "AQUARIUM-FUTURE_GIFT.title": "Future Gift"
+  
+  
 }
